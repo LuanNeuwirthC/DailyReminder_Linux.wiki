@@ -11,8 +11,7 @@ Esta documentação tem como objetivo orientar tanto os usuários finais quanto 
 
 2. **[Guia de Instalação e Atualização](link-para-a-pagina)**
    - Passo a passo para instalação limpa.
-   - Como atualizar para uma nova versão.
-   - Desinstalação.
+
 
 3. **[Documentação Técnica (Devs)](Docs)**
    - Arquitetura do projeto.
