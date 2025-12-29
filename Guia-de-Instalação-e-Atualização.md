@@ -11,7 +11,7 @@ Este guia orienta sobre como instalar o **Daily Reminder** em distribuições Li
 Esta é a maneira mais fácil e segura de instalar. O instalador `.deb` gerencia automaticamente todas as dependências necessárias.
 
 ### 1. Baixar o Instalador
-1. Vá até a aba **[Releases](../../releases)** deste repositório.
+1. Vá até a aba **[Releases](../../releases/tag/v1.0.7)** deste repositório.
 2. Baixe o arquivo (ex: `dailyreminder_installer_v7`).
 
 ### 2. Instalar via Terminal
