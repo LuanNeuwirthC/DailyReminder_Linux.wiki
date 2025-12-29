@@ -30,3 +30,7 @@ unzip dailyreminder_installer_*.zip
 
 # 3. Instale o pacote .deb (O ./ é importante!)
 sudo apt install ./DailyReminder_*.deb
+
+```
+
+> Se for necessário, abrir a aba de propriedades do app e dar as permissões de execução manualmente
