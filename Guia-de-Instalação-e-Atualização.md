@@ -34,3 +34,23 @@ sudo apt install ./DailyReminder_*.deb
 ```
 
 > Se for necessário, abrir a aba de propriedades do app e dar as permissões de execução manualmente
+
+# 🔄 Como Atualizar
+Quando uma nova versão for lançada, o processo é simples:
+
+1. Baixe o novo arquivo .deb.
+2. Rode o mesmo comando de instalação acima.
+
+O sistema Linux detectará que é uma atualização e substituirá a versão antiga automaticamente, mantendo suas configurações salvas.
+
+# 🗑️ Como Desinstalar
+Caso precise remover o aplicativo da máquina:
+
+```
+sudo apt remove dailyreminder
+```
+
+Para remover também as configurações pessoais (banco de dados de horários):
+```
+rm -rf ~/.local/share/DailyReminder
+```
