@@ -14,7 +14,7 @@ Esta documentação tem como objetivo orientar tanto os usuários finais quanto 
    - Como atualizar para uma nova versão.
    - Desinstalação.
 
-3. **[Documentação Técnica (Devs)](link-para-a-pagina)**
+3. **[Documentação Técnica (Devs)](Docs)**
    - Arquitetura do projeto.
    - Estrutura de arquivos e banco de dados.
    - Como funciona o Build Automático (.deb).
